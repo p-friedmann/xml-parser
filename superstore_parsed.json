@@ -1,0 +1,2365 @@
+{
+  "source_file": "Superstore demo dashboard.twb",
+  "source_type": "tableau_workbook",
+  "parser_version": "0.3",
+  "report": {
+    "name": "Superstore demo dashboard",
+    "tableau_version": "18.1",
+    "source_build": "2024.3.4 (20243.25.0208.0338)",
+    "truncated_export": false,
+    "counts": {
+      "data_sources": 1,
+      "fields": 23,
+      "calculated_fields": 11,
+      "parameters": 6,
+      "worksheets": 4,
+      "dashboards": 1,
+      "actions": 2
+    }
+  },
+  "datasources": [
+    {
+      "id": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "name": "Sample - Superstore",
+      "connection": {
+        "class": "federated",
+        "server": "",
+        "database": "",
+        "file": ""
+      },
+      "tables": [
+        "[Orders$]",
+        "[People$]",
+        "[Returns$]"
+      ],
+      "used_by_worksheets": [
+        "Chart 1",
+        "Chart 2",
+        "Chart 3",
+        "Chart 4"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "name": ":Measure Names",
+      "caption": ":Measure Names",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "datatype": "string",
+      "role": "dimension",
+      "type": "nominal",
+      "aggregation": null,
+      "used_by_worksheets": [
+        "Chart 1"
+      ]
+    },
+    {
+      "name": "Category",
+      "caption": "Category",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "datatype": "string",
+      "role": "dimension",
+      "type": "nominal",
+      "aggregation": null,
+      "used_by_worksheets": [
+        "Chart 3"
+      ]
+    },
+    {
+      "name": "City",
+      "caption": "City",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "datatype": "string",
+      "role": "dimension",
+      "type": "nominal",
+      "aggregation": null,
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Country/Region",
+      "caption": "Country/Region",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "datatype": "string",
+      "role": "dimension",
+      "type": "nominal",
+      "aggregation": null,
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Customer Name",
+      "caption": "Customer Name",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "datatype": "string",
+      "role": "dimension",
+      "type": "nominal",
+      "aggregation": null,
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Discount",
+      "caption": "Discount",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "datatype": "real",
+      "role": "measure",
+      "type": "quantitative",
+      "aggregation": null,
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Order Date",
+      "caption": "Order Date",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "datatype": "date",
+      "role": "dimension",
+      "type": "ordinal",
+      "aggregation": null,
+      "used_by_worksheets": [
+        "Chart 2"
+      ]
+    },
+    {
+      "name": "Order ID (Returns)",
+      "caption": "Order ID (Returns)",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "datatype": "string",
+      "role": "dimension",
+      "type": "nominal",
+      "aggregation": null,
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Order ID",
+      "caption": "Order ID",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "datatype": "string",
+      "role": "dimension",
+      "type": "nominal",
+      "aggregation": null,
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Postal Code",
+      "caption": "Postal Code",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "datatype": "string",
+      "role": "dimension",
+      "type": "nominal",
+      "aggregation": null,
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Product Name",
+      "caption": "Product Name",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "datatype": "string",
+      "role": "dimension",
+      "type": "nominal",
+      "aggregation": null,
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Profit",
+      "caption": "Profit",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "datatype": "real",
+      "role": "measure",
+      "type": "quantitative",
+      "aggregation": null,
+      "used_by_worksheets": [
+        "Chart 3",
+        "Chart 4"
+      ]
+    },
+    {
+      "name": "Region (People)",
+      "caption": "Region (People)",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "datatype": "string",
+      "role": "dimension",
+      "type": "nominal",
+      "aggregation": null,
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Region",
+      "caption": "Region",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "datatype": "string",
+      "role": "dimension",
+      "type": "nominal",
+      "aggregation": null,
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Row ID",
+      "caption": "Row ID",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "datatype": "integer",
+      "role": "dimension",
+      "type": "ordinal",
+      "aggregation": null,
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Sales",
+      "caption": "Sales",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "datatype": "real",
+      "role": "measure",
+      "type": "quantitative",
+      "aggregation": null,
+      "used_by_worksheets": [
+        "Chart 2",
+        "Chart 3"
+      ]
+    },
+    {
+      "name": "Segment",
+      "caption": "Segment",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "datatype": "string",
+      "role": "dimension",
+      "type": "nominal",
+      "aggregation": null,
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Ship Mode",
+      "caption": "Ship Mode",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "datatype": "string",
+      "role": "dimension",
+      "type": "nominal",
+      "aggregation": null,
+      "used_by_worksheets": []
+    },
+    {
+      "name": "State/Province",
+      "caption": "State/Province",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "datatype": "string",
+      "role": "dimension",
+      "type": "nominal",
+      "aggregation": null,
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Sub-Category",
+      "caption": "Sub-Category",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "datatype": "string",
+      "role": "dimension",
+      "type": "nominal",
+      "aggregation": null,
+      "used_by_worksheets": [
+        "Chart 3"
+      ]
+    },
+    {
+      "name": "Orders_6D2EF74F348B46BDA976A7AEEA6FB5C9",
+      "caption": "Orders",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "datatype": "table",
+      "role": "measure",
+      "type": "quantitative",
+      "aggregation": null,
+      "used_by_worksheets": []
+    },
+    {
+      "name": "People_37AF7429D04E4916914EED91681E5975",
+      "caption": "People",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "datatype": "table",
+      "role": "measure",
+      "type": "quantitative",
+      "aggregation": null,
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Returns_11818460B7524AB795D23E763C65D6BC",
+      "caption": "Returns",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "datatype": "table",
+      "role": "measure",
+      "type": "quantitative",
+      "aggregation": null,
+      "used_by_worksheets": []
+    }
+  ],
+  "calculated_fields": [
+    {
+      "name": "Calculation_0831103151444568",
+      "caption": "Days to Ship Actual",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "formula": "DATEDIFF('day',[Order Date],[Ship Date])",
+      "datatype": "integer",
+      "depends_on_fields": [
+        "Order Date",
+        "Ship Date"
+      ],
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Calculation_1659576470224826368",
+      "caption": "Orders Count",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "formula": "COUNTD([Order ID])",
+      "datatype": "integer",
+      "depends_on_fields": [
+        "Order ID"
+      ],
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Calculation_5421109230915137",
+      "caption": "Sales Forecast",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "formula": "[Sales]*(1-[Parameters].[Parameter 2])*(1+[Parameters].[Parameter 1])",
+      "datatype": "real",
+      "depends_on_fields": [
+        "Sales",
+        "Parameters",
+        "Parameter 2",
+        "Parameter 1"
+      ],
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Calculation_6401103171259723",
+      "caption": "Ship Status",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "formula": "if [Calculation_0831103151444568]> [Calculation_6861103170623145] then \"Shipped Late\" \r\nelseIF [Calculation_0831103151444568]= [Calculation_6861103170623145] then \"Shipped On Time\"\r\nElse \"Shipped Early\" end",
+      "datatype": "string",
+      "depends_on_fields": [
+        "Calculation_0831103151444568",
+        "Calculation_6861103170623145"
+      ],
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Calculation_6861103170623145",
+      "caption": "Days to Ship Scheduled",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "formula": "CASE  [Ship Mode]\r\nWHEN \"Same Day\" THEN 0\r\nWHEN \"First Class\" THEN 1\r\nWHEN \"Second Class\" THEN 3\r\nWHEN \"Standard Class\" THEN 6\r\nEND",
+      "datatype": "integer",
+      "depends_on_fields": [
+        "Ship Mode"
+      ],
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Calculation_9060122104947471",
+      "caption": "Order Profitable?",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "formula": "{fixed [Order ID]:sum([Profit])}>0\r\n// calculates the profit at the order level",
+      "datatype": "boolean",
+      "depends_on_fields": [
+        "Order ID",
+        "Profit"
+      ],
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Calculation_9321103144526191",
+      "caption": "Sales per Customer",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "formula": "Sum([Sales])/countD([Customer Name])",
+      "datatype": "real",
+      "depends_on_fields": [
+        "Sales",
+        "Customer Name"
+      ],
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Calculation_9921103144103743",
+      "caption": "Profit Ratio",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "formula": "sum([Profit])/sum([Sales])",
+      "datatype": "real",
+      "depends_on_fields": [
+        "Profit",
+        "Sales"
+      ],
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Calculation_9951107165644870",
+      "caption": "Sales above Target?",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "formula": "If Sum([Sales])>SUM([federated.0hgpf0j1fdpvv316shikk0mmdlec].[Sales Target]) then \"Above Target\" else \"Below Target\" end",
+      "datatype": "string",
+      "depends_on_fields": [
+        "Sales",
+        "federated.0hgpf0j1fdpvv316shikk0mmdlec",
+        "Sales Target"
+      ],
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Sales est (copy)",
+      "caption": "Units estimate",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "formula": "ROUND([Quantity]*(1-[Parameters].[Parameter 2])*(1+[Parameters].[Parameter 1]),0)",
+      "datatype": "real",
+      "depends_on_fields": [
+        "Quantity",
+        "Parameters",
+        "Parameter 2",
+        "Parameter 1"
+      ],
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Sales per Customer (copy)",
+      "caption": "Profit per Order",
+      "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+      "formula": "Sum([Profit])/countD([Order ID])",
+      "datatype": "real",
+      "depends_on_fields": [
+        "Profit",
+        "Order ID"
+      ],
+      "used_by_worksheets": []
+    }
+  ],
+  "parameters": [
+    {
+      "name": "Base Salary",
+      "datatype": "integer",
+      "default": "50000",
+      "allowed": {
+        "type": "any"
+      },
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Commission Rate",
+      "datatype": "real",
+      "default": "18.399999999999999",
+      "allowed": {
+        "type": "any"
+      },
+      "used_by_worksheets": []
+    },
+    {
+      "name": "New Quota",
+      "datatype": "integer",
+      "default": "500000",
+      "allowed": {
+        "type": "any"
+      },
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Parameter 1 1",
+      "datatype": "string",
+      "default": "\"Names\"",
+      "allowed": {
+        "type": "list",
+        "members": [
+          "\"\\% quota ascending\"",
+          "\"\\% quota descending\"",
+          "\"Names\""
+        ]
+      },
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Parameter 1",
+      "datatype": "real",
+      "default": "0.59999999999999998",
+      "allowed": {
+        "type": "any"
+      },
+      "used_by_worksheets": []
+    },
+    {
+      "name": "Parameter 2",
+      "datatype": "real",
+      "default": "0.064000000000000001",
+      "allowed": {
+        "type": "any"
+      },
+      "used_by_worksheets": []
+    }
+  ],
+  "worksheets": [
+    {
+      "name": "Chart 1",
+      "mark_type": "Automatic",
+      "rows": [],
+      "columns": [
+        ":Measure Names"
+      ],
+      "color": null,
+      "filters": [
+        {
+          "field": ":Measure Names",
+          "type": "categorical",
+          "scope": "sheet"
+        },
+        {
+          "field": "Action (Category,Sub-Category)",
+          "type": "categorical",
+          "scope": "sheet"
+        }
+      ],
+      "datasources": [
+        "federated.10nnk8d1vgmw8q17yu76u06pnbcj"
+      ],
+      "dashboards": [
+        "Sales Demo Dashboard"
+      ]
+    },
+    {
+      "name": "Chart 2",
+      "mark_type": "Automatic",
+      "rows": [
+        "Sales"
+      ],
+      "columns": [
+        "Order Date"
+      ],
+      "color": null,
+      "filters": [
+        {
+          "field": "Action (Category,Sub-Category)",
+          "type": "categorical",
+          "scope": "sheet"
+        }
+      ],
+      "datasources": [
+        "federated.10nnk8d1vgmw8q17yu76u06pnbcj"
+      ],
+      "dashboards": [
+        "Sales Demo Dashboard"
+      ]
+    },
+    {
+      "name": "Chart 3",
+      "mark_type": "Automatic",
+      "rows": [
+        "Category",
+        "Sub-Category"
+      ],
+      "columns": [
+        "Sales",
+        "Profit"
+      ],
+      "color": "Profit",
+      "filters": [],
+      "datasources": [
+        "federated.10nnk8d1vgmw8q17yu76u06pnbcj"
+      ],
+      "dashboards": [
+        "Sales Demo Dashboard"
+      ]
+    },
+    {
+      "name": "Chart 4",
+      "mark_type": "Automatic",
+      "rows": [
+        "Latitude (generated)"
+      ],
+      "columns": [
+        "Longitude (generated)"
+      ],
+      "color": "Profit",
+      "filters": [
+        {
+          "field": "Action (Category,Sub-Category)",
+          "type": "categorical",
+          "scope": "sheet"
+        }
+      ],
+      "datasources": [
+        "federated.10nnk8d1vgmw8q17yu76u06pnbcj"
+      ],
+      "dashboards": [
+        "Sales Demo Dashboard"
+      ]
+    }
+  ],
+  "dashboards": [
+    {
+      "name": "Sales Demo Dashboard",
+      "size": {
+        "width": "1300",
+        "height": "900"
+      },
+      "zones": [
+        {
+          "type": "layout-basic",
+          "ref": "",
+          "x": "0",
+          "y": "0",
+          "w": "100000",
+          "h": "100000"
+        },
+        {
+          "type": "layout-flow",
+          "ref": "",
+          "x": "615",
+          "y": "889",
+          "w": "98770",
+          "h": "98222"
+        },
+        {
+          "type": "layout-flow",
+          "ref": "",
+          "x": "615",
+          "y": "889",
+          "w": "98770",
+          "h": "98222"
+        },
+        {
+          "type": "title",
+          "ref": "",
+          "x": "615",
+          "y": "889",
+          "w": "98770",
+          "h": "3333"
+        },
+        {
+          "type": "",
+          "ref": "Chart 1",
+          "x": "615",
+          "y": "4222",
+          "w": "98770",
+          "h": "12333"
+        },
+        {
+          "type": "layout-basic",
+          "ref": "",
+          "x": "615",
+          "y": "16555",
+          "w": "98770",
+          "h": "82556"
+        },
+        {
+          "type": "",
+          "ref": "Chart 3",
+          "x": "615",
+          "y": "16555",
+          "w": "49384",
+          "h": "82556"
+        },
+        {
+          "type": "",
+          "ref": "Chart 4",
+          "x": "49999",
+          "y": "16555",
+          "w": "49386",
+          "h": "41278"
+        },
+        {
+          "type": "",
+          "ref": "Chart 2",
+          "x": "49999",
+          "y": "57833",
+          "w": "49386",
+          "h": "41278"
+        },
+        {
+          "type": "layout-basic",
+          "ref": "",
+          "x": "0",
+          "y": "0",
+          "w": "100000",
+          "h": "100000"
+        },
+        {
+          "type": "layout-flow",
+          "ref": "",
+          "x": "615",
+          "y": "889",
+          "w": "98770",
+          "h": "98222"
+        },
+        {
+          "type": "title",
+          "ref": "",
+          "x": "615",
+          "y": "889",
+          "w": "98770",
+          "h": "3333"
+        },
+        {
+          "type": "",
+          "ref": "Chart 1",
+          "x": "615",
+          "y": "4222",
+          "w": "98770",
+          "h": "12333"
+        },
+        {
+          "type": "",
+          "ref": "Chart 3",
+          "x": "615",
+          "y": "16555",
+          "w": "49384",
+          "h": "82556"
+        },
+        {
+          "type": "",
+          "ref": "Chart 4",
+          "x": "49999",
+          "y": "16555",
+          "w": "49386",
+          "h": "41278"
+        },
+        {
+          "type": "",
+          "ref": "Chart 2",
+          "x": "49999",
+          "y": "57833",
+          "w": "49386",
+          "h": "41278"
+        }
+      ],
+      "worksheets": [
+        "Chart 1",
+        "Chart 3",
+        "Chart 4",
+        "Chart 2"
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "name": "Filter 1 (generated)",
+      "type": "activation",
+      "source": ""
+    },
+    {
+      "name": "Filter 2 (generated)",
+      "type": "activation",
+      "source": ""
+    }
+  ],
+  "lineage": [
+    {
+      "from": "Sample - Superstore",
+      "to": "Chart 1",
+      "to_type": "worksheet"
+    },
+    {
+      "from": "Sample - Superstore",
+      "to": "Chart 2",
+      "to_type": "worksheet"
+    },
+    {
+      "from": "Sample - Superstore",
+      "to": "Chart 3",
+      "to_type": "worksheet"
+    },
+    {
+      "from": "Sample - Superstore",
+      "to": "Chart 4",
+      "to_type": "worksheet"
+    },
+    {
+      "from": "Order Date",
+      "to": "Calculation_0831103151444568",
+      "to_type": "calculated_field"
+    },
+    {
+      "from": "Ship Date",
+      "to": "Calculation_0831103151444568",
+      "to_type": "calculated_field"
+    },
+    {
+      "from": "Order ID",
+      "to": "Calculation_1659576470224826368",
+      "to_type": "calculated_field"
+    },
+    {
+      "from": "Sales",
+      "to": "Calculation_5421109230915137",
+      "to_type": "calculated_field"
+    },
+    {
+      "from": "Parameters",
+      "to": "Calculation_5421109230915137",
+      "to_type": "calculated_field"
+    },
+    {
+      "from": "Parameter 2",
+      "to": "Calculation_5421109230915137",
+      "to_type": "calculated_field"
+    },
+    {
+      "from": "Parameter 1",
+      "to": "Calculation_5421109230915137",
+      "to_type": "calculated_field"
+    },
+    {
+      "from": "Calculation_0831103151444568",
+      "to": "Calculation_6401103171259723",
+      "to_type": "calculated_field"
+    },
+    {
+      "from": "Calculation_6861103170623145",
+      "to": "Calculation_6401103171259723",
+      "to_type": "calculated_field"
+    },
+    {
+      "from": "Ship Mode",
+      "to": "Calculation_6861103170623145",
+      "to_type": "calculated_field"
+    },
+    {
+      "from": "Order ID",
+      "to": "Calculation_9060122104947471",
+      "to_type": "calculated_field"
+    },
+    {
+      "from": "Profit",
+      "to": "Calculation_9060122104947471",
+      "to_type": "calculated_field"
+    },
+    {
+      "from": "Sales",
+      "to": "Calculation_9321103144526191",
+      "to_type": "calculated_field"
+    },
+    {
+      "from": "Customer Name",
+      "to": "Calculation_9321103144526191",
+      "to_type": "calculated_field"
+    },
+    {
+      "from": "Profit",
+      "to": "Calculation_9921103144103743",
+      "to_type": "calculated_field"
+    },
+    {
+      "from": "Sales",
+      "to": "Calculation_9921103144103743",
+      "to_type": "calculated_field"
+    },
+    {
+      "from": "Sales",
+      "to": "Calculation_9951107165644870",
+      "to_type": "calculated_field"
+    },
+    {
+      "from": "federated.0hgpf0j1fdpvv316shikk0mmdlec",
+      "to": "Calculation_9951107165644870",
+      "to_type": "calculated_field"
+    },
+    {
+      "from": "Sales Target",
+      "to": "Calculation_9951107165644870",
+      "to_type": "calculated_field"
+    },
+    {
+      "from": "Quantity",
+      "to": "Sales est (copy)",
+      "to_type": "calculated_field"
+    },
+    {
+      "from": "Parameters",
+      "to": "Sales est (copy)",
+      "to_type": "calculated_field"
+    },
+    {
+      "from": "Parameter 2",
+      "to": "Sales est (copy)",
+      "to_type": "calculated_field"
+    },
+    {
+      "from": "Parameter 1",
+      "to": "Sales est (copy)",
+      "to_type": "calculated_field"
+    },
+    {
+      "from": "Profit",
+      "to": "Sales per Customer (copy)",
+      "to_type": "calculated_field"
+    },
+    {
+      "from": "Order ID",
+      "to": "Sales per Customer (copy)",
+      "to_type": "calculated_field"
+    },
+    {
+      "from": ":Measure Names",
+      "to": "Chart 1",
+      "to_type": "worksheet"
+    },
+    {
+      "from": "Sales",
+      "to": "Chart 2",
+      "to_type": "worksheet"
+    },
+    {
+      "from": "Order Date",
+      "to": "Chart 2",
+      "to_type": "worksheet"
+    },
+    {
+      "from": "Category",
+      "to": "Chart 3",
+      "to_type": "worksheet"
+    },
+    {
+      "from": "Sub-Category",
+      "to": "Chart 3",
+      "to_type": "worksheet"
+    },
+    {
+      "from": "Sales",
+      "to": "Chart 3",
+      "to_type": "worksheet"
+    },
+    {
+      "from": "Profit",
+      "to": "Chart 3",
+      "to_type": "worksheet"
+    }
+  ],
+  "quality_flags": [
+    {
+      "severity": "info",
+      "code": "unused_calculations",
+      "object": "11 calculations",
+      "message": "Days to Ship Actual; Orders Count; Sales Forecast; Ship Status; Days to Ship Scheduled; Order Profitable?; Sales per Customer; Profit Ratio; Sales above Target?; Units estimate; Profit per Order"
+    }
+  ],
+  "context_summary": "Tableau workbook 'Superstore demo dashboard' with 1 data source(s), 4 worksheet(s), 1 dashboard(s), 6 parameter(s) and 11 calculated field(s). Dashboards: Sales Demo Dashboard (4 sheets).",
+  "options": {
+    "source_schema": [
+      {
+        "table": "[Orders$]",
+        "column": "Row ID",
+        "datatype": "integer",
+        "ordinal": "0"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Order ID",
+        "datatype": "string",
+        "ordinal": "1"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Order Date",
+        "datatype": "date",
+        "ordinal": "2"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Ship Date",
+        "datatype": "date",
+        "ordinal": "3"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Ship Mode",
+        "datatype": "string",
+        "ordinal": "4"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Customer ID",
+        "datatype": "string",
+        "ordinal": "5"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Customer Name",
+        "datatype": "string",
+        "ordinal": "6"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Segment",
+        "datatype": "string",
+        "ordinal": "7"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Country/Region",
+        "datatype": "string",
+        "ordinal": "8"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "City",
+        "datatype": "string",
+        "ordinal": "9"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "State/Province",
+        "datatype": "string",
+        "ordinal": "10"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Postal Code",
+        "datatype": "string",
+        "ordinal": "11"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Region",
+        "datatype": "string",
+        "ordinal": "12"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Product ID",
+        "datatype": "string",
+        "ordinal": "13"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Category",
+        "datatype": "string",
+        "ordinal": "14"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Sub-Category",
+        "datatype": "string",
+        "ordinal": "15"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Product Name",
+        "datatype": "string",
+        "ordinal": "16"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Sales",
+        "datatype": "real",
+        "ordinal": "17"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Quantity",
+        "datatype": "integer",
+        "ordinal": "18"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Discount",
+        "datatype": "real",
+        "ordinal": "19"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Profit",
+        "datatype": "real",
+        "ordinal": "20"
+      },
+      {
+        "table": "[People$]",
+        "column": "Regional Manager",
+        "datatype": "string",
+        "ordinal": "0"
+      },
+      {
+        "table": "[People$]",
+        "column": "Region",
+        "datatype": "string",
+        "ordinal": "1"
+      },
+      {
+        "table": "[Returns$]",
+        "column": "Returned",
+        "datatype": "string",
+        "ordinal": "0"
+      },
+      {
+        "table": "[Returns$]",
+        "column": "Order ID",
+        "datatype": "string",
+        "ordinal": "1"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Row ID",
+        "datatype": "integer",
+        "ordinal": "0"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Order ID",
+        "datatype": "string",
+        "ordinal": "1"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Order Date",
+        "datatype": "date",
+        "ordinal": "2"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Ship Date",
+        "datatype": "date",
+        "ordinal": "3"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Ship Mode",
+        "datatype": "string",
+        "ordinal": "4"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Customer ID",
+        "datatype": "string",
+        "ordinal": "5"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Customer Name",
+        "datatype": "string",
+        "ordinal": "6"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Segment",
+        "datatype": "string",
+        "ordinal": "7"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Country/Region",
+        "datatype": "string",
+        "ordinal": "8"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "City",
+        "datatype": "string",
+        "ordinal": "9"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "State/Province",
+        "datatype": "string",
+        "ordinal": "10"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Postal Code",
+        "datatype": "string",
+        "ordinal": "11"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Region",
+        "datatype": "string",
+        "ordinal": "12"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Product ID",
+        "datatype": "string",
+        "ordinal": "13"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Category",
+        "datatype": "string",
+        "ordinal": "14"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Sub-Category",
+        "datatype": "string",
+        "ordinal": "15"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Product Name",
+        "datatype": "string",
+        "ordinal": "16"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Sales",
+        "datatype": "real",
+        "ordinal": "17"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Quantity",
+        "datatype": "integer",
+        "ordinal": "18"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Discount",
+        "datatype": "real",
+        "ordinal": "19"
+      },
+      {
+        "table": "[Orders$]",
+        "column": "Profit",
+        "datatype": "real",
+        "ordinal": "20"
+      },
+      {
+        "table": "[People$]",
+        "column": "Regional Manager",
+        "datatype": "string",
+        "ordinal": "0"
+      },
+      {
+        "table": "[People$]",
+        "column": "Region",
+        "datatype": "string",
+        "ordinal": "1"
+      },
+      {
+        "table": "[Returns$]",
+        "column": "Returned",
+        "datatype": "string",
+        "ordinal": "0"
+      },
+      {
+        "table": "[Returns$]",
+        "column": "Order ID",
+        "datatype": "string",
+        "ordinal": "1"
+      }
+    ],
+    "joins": [],
+    "extracts": [
+      {
+        "enabled": "true",
+        "type": "hyper",
+        "file": "federated.hyper"
+      }
+    ],
+    "groups_sets_bins": [
+      {
+        "kind": "group",
+        "name": "[Action (Category)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (Category,MONTH(Order Date))]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (Category,Sub-Category)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (Category,YEAR(Order Date),MONTH(Order Date))]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (Customer Segment)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (Delayed?)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (MONTH(Order Date),Product Category)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (MONTH(Order Date),Product Category,ProductSub-Category)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (MONTH(Order Date),Product Category,Segment) 1]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (MONTH(Order Date),Product Category,Segment)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (MONTH(Order Date),ProductSub-Category)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (MONTH(Order Date),Segment)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (Order Profitable?,Category,MONTH(Order Date))]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (Order Profitable?,MONTH(Order Date),Segment)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (Postal Code,State/Province) 1]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (Postal Code,State/Province)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (Product Category,ProductSub-Category,Segment)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (ProductSub-Category,Region,Segment)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (ProductSub-Category,State/Province)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (QUARTER(Order Date),MONTH(Order Date),Product Category,ProductSub-Category)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (QUARTER(Order Date),MONTH(Order Date),ProductSub-Category)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (Region)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (Segment)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (Ship Status)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (Ship Status,Customer Name,Order Date,Order ID,Product Name,Ship Mode)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (Ship Status,YEAR(Order Date),WEEK(Order Date))]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (State/Province)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (Transaction Profit,MONTH(Order Date),Segment)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (YEAR(Order Date),MONTH(Order Date))]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (YEAR(Order Date),MONTH(Order Date),Product Category)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Action (YEAR(Order Date),MONTH(Order Date),Segment)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Tooltip (Country/Region,State/Province)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "group",
+        "name": "[Tooltip (State/Province)]",
+        "function": "crossjoin"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[ctd:Customer Name:qk]",
+        "source": "[Customer Name]",
+        "derivation": "CountD"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[mn:Order Date:ok]",
+        "source": "[Order Date]",
+        "derivation": "Month"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[none:Calculation_6401103171259723:nk]",
+        "source": "[Calculation_6401103171259723]",
+        "derivation": "None"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[none:Calculation_9060122104947471:nk]",
+        "source": "[Calculation_9060122104947471]",
+        "derivation": "None"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[none:Category:nk]",
+        "source": "[Category]",
+        "derivation": "None"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[none:Forecast Indicator:nk]",
+        "source": "[Forecast Indicator]",
+        "derivation": "None"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[none:Postal Code:nk]",
+        "source": "[Postal Code]",
+        "derivation": "None"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[none:Segment:nk]",
+        "source": "[Segment]",
+        "derivation": "None"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[none:Sub-Category:nk]",
+        "source": "[Sub-Category]",
+        "derivation": "None"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[qr:Order Date:ok]",
+        "source": "[Order Date]",
+        "derivation": "Quarter"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[rank:sum:Sales:qk]",
+        "source": "[Sales]",
+        "derivation": "Sum"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[sum:Calculation_5421109230915137:qk]",
+        "source": "[Calculation_5421109230915137]",
+        "derivation": "Sum"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[sum:Sales est (copy):qk]",
+        "source": "[Sales est (copy)]",
+        "derivation": "Sum"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[sum:Sales:qk]",
+        "source": "[Sales]",
+        "derivation": "Sum"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[tmn:Order Date:ok]",
+        "source": "[Order Date]",
+        "derivation": "Month-Trunc"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[twk:Order Date:ok]",
+        "source": "[Order Date]",
+        "derivation": "Week-Trunc"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[usr:Calculation_9921103144103743:qk]",
+        "source": "[Calculation_9921103144103743]",
+        "derivation": "User"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[usr:Calculation_9951107165644870:nk]",
+        "source": "[Calculation_9951107165644870]",
+        "derivation": "User"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[yr:Order Date:ok]",
+        "source": "[Order Date]",
+        "derivation": "Year"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[sum:Profit:qk]",
+        "source": "[Profit]",
+        "derivation": "Sum"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[sum:Quantity:qk]",
+        "source": "[Quantity]",
+        "derivation": "Sum"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[sum:Sales:qk]",
+        "source": "[Sales]",
+        "derivation": "Sum"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[usr:Calculation_1659576470224826368:qk]",
+        "source": "[Calculation_1659576470224826368]",
+        "derivation": "User"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[sum:Sales:qk]",
+        "source": "[Sales]",
+        "derivation": "Sum"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[tmn:Order Date:qk]",
+        "source": "[Order Date]",
+        "derivation": "Month-Trunc"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[none:Category:nk]",
+        "source": "[Category]",
+        "derivation": "None"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[none:Sub-Category:nk]",
+        "source": "[Sub-Category]",
+        "derivation": "None"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[sum:Profit:qk]",
+        "source": "[Profit]",
+        "derivation": "Sum"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[sum:Sales:qk]",
+        "source": "[Sales]",
+        "derivation": "Sum"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[none:Country/Region:nk]",
+        "source": "[Country/Region]",
+        "derivation": "None"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[none:State/Province:nk]",
+        "source": "[State/Province]",
+        "derivation": "None"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[sum:Profit:qk]",
+        "source": "[Profit]",
+        "derivation": "Sum"
+      },
+      {
+        "kind": "column_instance",
+        "name": "[sum:Sales:qk]",
+        "source": "[Sales]",
+        "derivation": "Sum"
+      }
+    ],
+    "aliases": [
+      {
+        "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+        "field": "[:Measure Names]",
+        "key": "\"[federated.10nnk8d1vgmw8q17yu76u06pnbcj].[ctd:Customer Name:qk]\"",
+        "value": "Count of Customers"
+      },
+      {
+        "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+        "field": "[Calculation_9060122104947471]",
+        "key": "false",
+        "value": "Unprofitable"
+      },
+      {
+        "datasource": "federated.10nnk8d1vgmw8q17yu76u06pnbcj",
+        "field": "[Calculation_9060122104947471]",
+        "key": "true",
+        "value": "Profitable"
+      }
+    ],
+    "field_formats": [
+      {
+        "field": "[Base Salary]",
+        "hidden": null,
+        "default_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "[Commission Rate]",
+        "hidden": null,
+        "default_format": "n#,##0.0\"%\";-#,##0.0\"%\""
+      },
+      {
+        "field": "[New Quota]",
+        "hidden": null,
+        "default_format": "c\"$\"#,##0,K;(\"$\"#,##0,K)"
+      },
+      {
+        "field": "[Parameter 1]",
+        "hidden": null,
+        "default_format": "p0%"
+      },
+      {
+        "field": "[Parameter 2]",
+        "hidden": null,
+        "default_format": "p0.00%"
+      },
+      {
+        "field": "[Calculation_5421109230915137]",
+        "hidden": null,
+        "default_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "[Calculation_9321103144526191]",
+        "hidden": null,
+        "default_format": "C1033%"
+      },
+      {
+        "field": "[Calculation_9921103144103743]",
+        "hidden": null,
+        "default_format": "p0.0%"
+      },
+      {
+        "field": "[Discount]",
+        "hidden": null,
+        "default_format": "p0.00%"
+      },
+      {
+        "field": "[Order ID (Returns)]",
+        "hidden": "true",
+        "default_format": null
+      },
+      {
+        "field": "[Postal Code]",
+        "hidden": null,
+        "default_format": "*00000"
+      },
+      {
+        "field": "[Profit]",
+        "hidden": null,
+        "default_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "[Region (People)]",
+        "hidden": "true",
+        "default_format": null
+      },
+      {
+        "field": "[Sales est (copy)]",
+        "hidden": "true",
+        "default_format": "n#,##0;-#,##0"
+      },
+      {
+        "field": "[Sales per Customer (copy)]",
+        "hidden": null,
+        "default_format": "C1033%"
+      },
+      {
+        "field": "[Sales]",
+        "hidden": null,
+        "default_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      }
+    ],
+    "worksheet_sorts": [],
+    "reference_lines": [],
+    "axes": [],
+    "encodings": [
+      {
+        "worksheet": "Chart 1",
+        "channel": "text",
+        "column": "[federated.10nnk8d1vgmw8q17yu76u06pnbcj].[Multiple Values]"
+      },
+      {
+        "worksheet": "Chart 3",
+        "channel": "color",
+        "column": "[federated.10nnk8d1vgmw8q17yu76u06pnbcj].[sum:Profit:qk]"
+      },
+      {
+        "worksheet": "Chart 4",
+        "channel": "color",
+        "column": "[federated.10nnk8d1vgmw8q17yu76u06pnbcj].[sum:Profit:qk]"
+      },
+      {
+        "worksheet": "Chart 4",
+        "channel": "lod",
+        "column": "[federated.10nnk8d1vgmw8q17yu76u06pnbcj].[none:Country/Region:nk]"
+      },
+      {
+        "worksheet": "Chart 4",
+        "channel": "lod",
+        "column": "[federated.10nnk8d1vgmw8q17yu76u06pnbcj].[none:State/Province:nk]"
+      },
+      {
+        "worksheet": "Chart 4",
+        "channel": "size",
+        "column": "[federated.10nnk8d1vgmw8q17yu76u06pnbcj].[sum:Sales:qk]"
+      }
+    ],
+    "worksheet_filters": [
+      {
+        "worksheet": "Chart 1",
+        "column": "[federated.10nnk8d1vgmw8q17yu76u06pnbcj].[:Measure Names]",
+        "class": "categorical",
+        "function": "union",
+        "members": 4
+      },
+      {
+        "worksheet": "Chart 1",
+        "column": "[federated.10nnk8d1vgmw8q17yu76u06pnbcj].[Action (Category,Sub-Category)]",
+        "class": "categorical",
+        "function": "crossjoin",
+        "members": 0
+      },
+      {
+        "worksheet": "Chart 2",
+        "column": "[federated.10nnk8d1vgmw8q17yu76u06pnbcj].[Action (Category,Sub-Category)]",
+        "class": "categorical",
+        "function": "crossjoin",
+        "members": 0
+      },
+      {
+        "worksheet": "Chart 4",
+        "column": "[federated.10nnk8d1vgmw8q17yu76u06pnbcj].[Action (Category,Sub-Category)]",
+        "class": "categorical",
+        "function": "crossjoin",
+        "members": 0
+      }
+    ],
+    "titles": [
+      {
+        "worksheet": "Chart 2",
+        "text": "Monthly Sales Trend",
+        "font": "Arial",
+        "size": "12"
+      },
+      {
+        "worksheet": "Chart 3",
+        "text": "Sales By Product",
+        "font": "Arial",
+        "size": "12"
+      },
+      {
+        "worksheet": "Chart 4",
+        "text": "Sales & Profit By Geography",
+        "font": "Arial",
+        "size": "12"
+      }
+    ],
+    "dashboard_zones": [
+      {
+        "dashboard": "Sales Demo Dashboard",
+        "zone_id": "4",
+        "type": "layout-basic",
+        "param": null,
+        "name": null,
+        "x": "0",
+        "y": "0",
+        "w": "100000",
+        "h": "100000",
+        "text": ""
+      },
+      {
+        "dashboard": "Sales Demo Dashboard",
+        "zone_id": "14",
+        "type": "layout-flow",
+        "param": "horz",
+        "name": null,
+        "x": "615",
+        "y": "889",
+        "w": "98770",
+        "h": "98222",
+        "text": ""
+      },
+      {
+        "dashboard": "Sales Demo Dashboard",
+        "zone_id": "5",
+        "type": "layout-flow",
+        "param": "vert",
+        "name": null,
+        "x": "615",
+        "y": "889",
+        "w": "98770",
+        "h": "98222",
+        "text": ""
+      },
+      {
+        "dashboard": "Sales Demo Dashboard",
+        "zone_id": "7",
+        "type": "title",
+        "param": null,
+        "name": null,
+        "x": "615",
+        "y": "889",
+        "w": "98770",
+        "h": "3333",
+        "text": ""
+      },
+      {
+        "dashboard": "Sales Demo Dashboard",
+        "zone_id": "8",
+        "type": null,
+        "param": null,
+        "name": "Chart 1",
+        "x": "615",
+        "y": "4222",
+        "w": "98770",
+        "h": "12333",
+        "text": ""
+      },
+      {
+        "dashboard": "Sales Demo Dashboard",
+        "zone_id": "6",
+        "type": "layout-basic",
+        "param": null,
+        "name": null,
+        "x": "615",
+        "y": "16555",
+        "w": "98770",
+        "h": "82556",
+        "text": ""
+      },
+      {
+        "dashboard": "Sales Demo Dashboard",
+        "zone_id": "9",
+        "type": null,
+        "param": null,
+        "name": "Chart 3",
+        "x": "615",
+        "y": "16555",
+        "w": "49384",
+        "h": "82556",
+        "text": ""
+      },
+      {
+        "dashboard": "Sales Demo Dashboard",
+        "zone_id": "12",
+        "type": null,
+        "param": null,
+        "name": "Chart 4",
+        "x": "49999",
+        "y": "16555",
+        "w": "49386",
+        "h": "41278",
+        "text": ""
+      },
+      {
+        "dashboard": "Sales Demo Dashboard",
+        "zone_id": "17",
+        "type": null,
+        "param": null,
+        "name": "Chart 2",
+        "x": "49999",
+        "y": "57833",
+        "w": "49386",
+        "h": "41278",
+        "text": ""
+      },
+      {
+        "dashboard": "Sales Demo Dashboard",
+        "zone_id": "27",
+        "type": "layout-basic",
+        "param": null,
+        "name": null,
+        "x": "0",
+        "y": "0",
+        "w": "100000",
+        "h": "100000",
+        "text": ""
+      },
+      {
+        "dashboard": "Sales Demo Dashboard",
+        "zone_id": "26",
+        "type": "layout-flow",
+        "param": "vert",
+        "name": null,
+        "x": "615",
+        "y": "889",
+        "w": "98770",
+        "h": "98222",
+        "text": ""
+      },
+      {
+        "dashboard": "Sales Demo Dashboard",
+        "zone_id": "7",
+        "type": "title",
+        "param": null,
+        "name": null,
+        "x": "615",
+        "y": "889",
+        "w": "98770",
+        "h": "3333",
+        "text": ""
+      },
+      {
+        "dashboard": "Sales Demo Dashboard",
+        "zone_id": "8",
+        "type": null,
+        "param": null,
+        "name": "Chart 1",
+        "x": "615",
+        "y": "4222",
+        "w": "98770",
+        "h": "12333",
+        "text": ""
+      },
+      {
+        "dashboard": "Sales Demo Dashboard",
+        "zone_id": "9",
+        "type": null,
+        "param": null,
+        "name": "Chart 3",
+        "x": "615",
+        "y": "16555",
+        "w": "49384",
+        "h": "82556",
+        "text": ""
+      },
+      {
+        "dashboard": "Sales Demo Dashboard",
+        "zone_id": "12",
+        "type": null,
+        "param": null,
+        "name": "Chart 4",
+        "x": "49999",
+        "y": "16555",
+        "w": "49386",
+        "h": "41278",
+        "text": ""
+      },
+      {
+        "dashboard": "Sales Demo Dashboard",
+        "zone_id": "17",
+        "type": null,
+        "param": null,
+        "name": "Chart 2",
+        "x": "49999",
+        "y": "57833",
+        "w": "49386",
+        "h": "41278",
+        "text": ""
+      }
+    ],
+    "device_layouts": [
+      {
+        "dashboard": "Sales Demo Dashboard",
+        "device": "Phone",
+        "size": {
+          "maxheight": "1050",
+          "minheight": "1050",
+          "sizing-mode": "vscroll"
+        }
+      }
+    ],
+    "actions_detail": [
+      {
+        "name": "Filter 1 (generated)",
+        "activation": "on-select",
+        "source_type": "sheet",
+        "source_worksheet": "Chart 4",
+        "command": "tsc:tsl-filter",
+        "params": {
+          "special-fields": "all",
+          "target": "Sales Demo Dashboard"
+        }
+      },
+      {
+        "name": "Filter 2 (generated)",
+        "activation": "on-select",
+        "source_type": "sheet",
+        "source_worksheet": "Chart 3",
+        "command": "tsc:tsl-filter",
+        "params": {
+          "special-fields": "all",
+          "target": "Sales Demo Dashboard"
+        }
+      }
+    ],
+    "styles": [
+      {
+        "element": "animation",
+        "attr": "animation-on",
+        "value": "ao-on",
+        "field": ""
+      },
+      {
+        "element": "animation",
+        "attr": "animation-duration",
+        "value": "0.69999998807907104",
+        "field": ""
+      },
+      {
+        "element": "cell",
+        "attr": "width",
+        "value": "224",
+        "field": "[federated.10nnk8d1vgmw8q17yu76u06pnbcj].[:Measure Names]"
+      },
+      {
+        "element": "cell",
+        "attr": "height",
+        "value": "73",
+        "field": ""
+      },
+      {
+        "element": "cell",
+        "attr": "font-size",
+        "value": "14",
+        "field": ""
+      },
+      {
+        "element": "cell",
+        "attr": "font-weight",
+        "value": "bold",
+        "field": ""
+      },
+      {
+        "element": "cell",
+        "attr": "text-align",
+        "value": "center",
+        "field": ""
+      },
+      {
+        "element": "mark",
+        "attr": "mark-labels-show",
+        "value": "true",
+        "field": ""
+      },
+      {
+        "element": "pane",
+        "attr": "minwidth",
+        "value": "-1",
+        "field": ""
+      },
+      {
+        "element": "pane",
+        "attr": "maxwidth",
+        "value": "-1",
+        "field": ""
+      },
+      {
+        "element": "pane",
+        "attr": "minheight",
+        "value": "-1",
+        "field": ""
+      },
+      {
+        "element": "pane",
+        "attr": "maxheight",
+        "value": "-1",
+        "field": ""
+      },
+      {
+        "element": "title",
+        "attr": "background-color",
+        "value": "#efebe8",
+        "field": ""
+      },
+      {
+        "element": "cell",
+        "attr": "height",
+        "value": "25",
+        "field": "[federated.10nnk8d1vgmw8q17yu76u06pnbcj].[none:Sub-Category:nk]"
+      },
+      {
+        "element": "header",
+        "attr": "width",
+        "value": "140",
+        "field": "[federated.10nnk8d1vgmw8q17yu76u06pnbcj].[none:Sub-Category:nk]"
+      },
+      {
+        "element": "title",
+        "attr": "background-color",
+        "value": "#efebe8",
+        "field": ""
+      },
+      {
+        "element": "mark",
+        "attr": "mark-labels-show",
+        "value": "true",
+        "field": ""
+      },
+      {
+        "element": "mark",
+        "attr": "mark-labels-cull",
+        "value": "true",
+        "field": ""
+      },
+      {
+        "element": "pane",
+        "attr": "minheight",
+        "value": "-1",
+        "field": ""
+      },
+      {
+        "element": "pane",
+        "attr": "maxheight",
+        "value": "-1",
+        "field": ""
+      },
+      {
+        "element": "mark",
+        "attr": "mark-labels-show",
+        "value": "true",
+        "field": ""
+      },
+      {
+        "element": "mark",
+        "attr": "mark-labels-cull",
+        "value": "true",
+        "field": ""
+      },
+      {
+        "element": "pane",
+        "attr": "minheight",
+        "value": "-1",
+        "field": ""
+      },
+      {
+        "element": "pane",
+        "attr": "maxheight",
+        "value": "-1",
+        "field": ""
+      },
+      {
+        "element": "mark",
+        "attr": "mark-labels-show",
+        "value": "true",
+        "field": ""
+      },
+      {
+        "element": "mark",
+        "attr": "mark-labels-cull",
+        "value": "true",
+        "field": ""
+      },
+      {
+        "element": "pane",
+        "attr": "minheight",
+        "value": "-1",
+        "field": ""
+      },
+      {
+        "element": "pane",
+        "attr": "maxheight",
+        "value": "-1",
+        "field": ""
+      },
+      {
+        "element": "title",
+        "attr": "background-color",
+        "value": "#efebe8",
+        "field": ""
+      },
+      {
+        "element": "map",
+        "attr": "washout",
+        "value": "0.0",
+        "field": ""
+      },
+      {
+        "element": "mark",
+        "attr": "size",
+        "value": "3.1270718574523926",
+        "field": ""
+      },
+      {
+        "element": "dash-title",
+        "attr": "font-size",
+        "value": "12",
+        "field": ""
+      },
+      {
+        "element": "dash-title",
+        "attr": "font-weight",
+        "value": "bold",
+        "field": ""
+      }
+    ],
+    "colors_palettes": [
+      {
+        "kind": "palette_ref",
+        "name": "tableau-orange-blue",
+        "field": "[Calculation_9921103144103743]",
+        "type": "interpolated"
+      },
+      {
+        "kind": "color_stop",
+        "name": "#4e79a7",
+        "field": "",
+        "type": ""
+      },
+      {
+        "kind": "color_stop",
+        "name": "#9c755f",
+        "field": "",
+        "type": ""
+      },
+      {
+        "kind": "color_stop",
+        "name": "#bab0ac",
+        "field": "",
+        "type": ""
+      },
+      {
+        "kind": "color_stop",
+        "name": "#027b8e",
+        "field": "",
+        "type": ""
+      },
+      {
+        "kind": "color_stop",
+        "name": "#a39fc9",
+        "field": "",
+        "type": ""
+      },
+      {
+        "kind": "color_stop",
+        "name": "#000000",
+        "field": "",
+        "type": ""
+      },
+      {
+        "kind": "color_stop",
+        "name": "#000000",
+        "field": "",
+        "type": ""
+      },
+      {
+        "kind": "color_stop",
+        "name": "#1c70ae",
+        "field": "",
+        "type": ""
+      },
+      {
+        "kind": "color_stop",
+        "name": "#2ca02c",
+        "field": "",
+        "type": ""
+      },
+      {
+        "kind": "color_stop",
+        "name": "#414451",
+        "field": "",
+        "type": ""
+      },
+      {
+        "kind": "color_stop",
+        "name": "#4e79a7",
+        "field": "",
+        "type": ""
+      },
+      {
+        "kind": "color_stop",
+        "name": "#f28e2b",
+        "field": "",
+        "type": ""
+      },
+      {
+        "kind": "color_stop",
+        "name": "#4e79a7",
+        "field": "",
+        "type": ""
+      },
+      {
+        "kind": "color_stop",
+        "name": "#f28e2b",
+        "field": "",
+        "type": ""
+      }
+    ],
+    "fonts": [
+      {
+        "text": "Monthly Sales Trend",
+        "font": "Arial",
+        "size": "12",
+        "bold": "true"
+      },
+      {
+        "text": "Sales By Product",
+        "font": "Arial",
+        "size": "12",
+        "bold": "true"
+      },
+      {
+        "text": "Sales & Profit By Geography",
+        "font": "Arial",
+        "size": "12",
+        "bold": "true"
+      }
+    ],
+    "windows_viewpoints": [
+      {
+        "name": "Sales Demo Dashboard",
+        "class": "dashboard",
+        "viewpoints": "Chart 1; Chart 2; Chart 3; Chart 4"
+      },
+      {
+        "name": "Chart 1",
+        "class": "worksheet",
+        "viewpoints": ""
+      },
+      {
+        "name": "Chart 2",
+        "class": "worksheet",
+        "viewpoints": ""
+      },
+      {
+        "name": "Chart 3",
+        "class": "worksheet",
+        "viewpoints": ""
+      },
+      {
+        "name": "Chart 4",
+        "class": "worksheet",
+        "viewpoints": ""
+      }
+    ],
+    "stories": []
+  }
+}
